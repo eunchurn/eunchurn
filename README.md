@@ -7,16 +7,16 @@
 [![sophonz terminal usage](https://link.sophonz.io/badge/u/vgz76ndv6d7c46z7oyl76znueq.svg)](https://sophonz.io)
 
 <!--START_SECTION:waka-->
-![Profile Views](http://img.shields.io/badge/Profile_Views-3-red)
+![Profile Views](http://img.shields.io/badge/Profile_Views-4-red)
 
 <!-- [![UsageScope ranking](https://api.usagescope.com/v1/badge/p_b6031e8fa0a747628daef71ee7e73006.svg)](https://usagescope.com) -->
 
  **🤓 My Personal GitHub Info** 
 
 ```properties
-🏆 12505 Personal contributions in the last year
+🏆 12524 Personal contributions in the last year
 
-🛡️ 47461 Total contributions when i start a github profile
+🛡️ 47480 Total contributions when i start a github profile
 
 💾 9.40 MB Used in Github's Storage
 
@@ -24,7 +24,7 @@ Not Opted to hire
 
 📖 138 Public repos 
 
-🔐 254 Private repos 
+🔐 255 Private repos 
 
 🔃 38 Followers 
 
@@ -33,43 +33,43 @@ Not Opted to hire
 ```
 📆 **I am human 👨‍💻** 
 ```text
-🌞 Morning   458 commits    ████████░░░░░░░░░░░░░░░░   33.14%
+🌞 Morning   424 commits    ████████░░░░░░░░░░░░░░░░   33.02%
 
-🌆 Daytime   432 commits    ███████░░░░░░░░░░░░░░░░░   31.26%
+🌆 Daytime   403 commits    ███████░░░░░░░░░░░░░░░░░   31.39%
 
-🌉 Evening   476 commits    ████████░░░░░░░░░░░░░░░░   34.44%
+🌉 Evening   442 commits    ████████░░░░░░░░░░░░░░░░   34.42%
 
-🌕 Night     16 commits     ▒░░░░░░░░░░░░░░░░░░░░░░░░   1.16%
+🌕 Night     15 commits     ▒░░░░░░░░░░░░░░░░░░░░░░░░   1.17%
 ```
 
 📅 **I do my best effort on** Wednesday
  ```text
-Monday       251 commits    ████░░░░░░░░░░░░░░░░░░░░   17.19%
+Monday       232 commits    ████░░░░░░░░░░░░░░░░░░░░   17.03%
 
-Tuesday      162 commits    ▒░░░░░░░░░░░░░░░░░░░░░░   11.1%
+Tuesday      150 commits    ▒░░░░░░░░░░░░░░░░░░░░░░   11.01%
 
-Wednesday    342 commits    █████░░░░░░░░░░░░░░░░░░░   23.42%
+Wednesday    332 commits    ██████░░░░░░░░░░░░░░░░░░   24.38%
 
-Thursday     225 commits    ▒░░░░░░░░░░░░░░░░░░░░░   15.41%
+Thursday     209 commits    ▒░░░░░░░░░░░░░░░░░░░░░   15.35%
 
-Friday       239 commits    ████░░░░░░░░░░░░░░░░░░░░   16.37%
+Friday       216 commits    ▒░░░░░░░░░░░░░░░░░░░░░   15.86%
 
-Saturday     74 commits     ▒░░░░░░░░░░░░░░░░░░░░░░░   5.07%
+Saturday     74 commits     ▒░░░░░░░░░░░░░░░░░░░░░░░   5.43%
 
-Sunday       167 commits    ▒░░░░░░░░░░░░░░░░░░░░░░   11.44%
+Sunday       149 commits    ▒░░░░░░░░░░░░░░░░░░░░░░   10.94%
 ```
 
 ***I Mostly Code in*** TypeScript 
 ```text
-TypeScript               61 repos            ████████████████░░░░░░░░   65.59%
+TypeScript               62 repos            ████████████████░░░░░░░░   66.67%
 
 Shell                    8 repos             ▒░░░░░░░░░░░░░░░░░░░░░░   8.6%
 
 Vue                      5 repos             ▒░░░░░░░░░░░░░░░░░░░░░░░   5.38%
 
-HTML                     4 repos             ▒░░░░░░░░░░░░░░░░░░░░░░░   4.3%
-
 CSS                      3 repos             ▒░░░░░░░░░░░░░░░░░░░░░░░░   3.23%
+
+HTML                     3 repos             ▒░░░░░░░░░░░░░░░░░░░░░░░░   3.23%
 
 JavaScript               3 repos             ▒░░░░░░░░░░░░░░░░░░░░░░░░   3.23%
 
@@ -91,7 +91,7 @@ TeX                      1 repo              ▒░░░░░░░░░░�
 
 
 ⌚ ***Last Stats Update on***
-Wed, 02 Dec 2026 06:01:47 GMT
+Wed, 02 Dec 2026 09:01:24 GMT
 <!--END_SECTION:waka-->
 
 <details>
@@ -264,10 +264,10 @@ Wed, 02 Dec 2026 06:01:47 GMT
 
 <h3>More..</h3>
 <p><img width="200" src="images/instagram-0.jpeg" /> <img width="200" src="images/instagram-1.jpeg" /> <img width="200" src="images/instagram-2.jpeg" /> <img width="200" src="images/instagram-3.jpeg" /></p>
-<p>posted by <a href="https://www.instagram.com/eunchurn/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Instagram_logo_2016.svg/1024px-Instagram_logo_2016.svg.png" width="20"/> @eunchurn!</a><br />Seoul, currently: <b> 17°C, <img width="20" src="http:&#x2F;&#x2F;openweathermap.org&#x2F;img&#x2F;wn&#x2F;01d@2x.png" /><i>clear sky</i></b><br />Today, the sun rises at <b>오전 07:28</b> and sets at <b>오후 05:14</b>.</p>
+<p>posted by <a href="https://www.instagram.com/eunchurn/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Instagram_logo_2016.svg/1024px-Instagram_logo_2016.svg.png" width="20"/> @eunchurn!</a><br />Seoul, currently: <b> 15°C, <img width="20" src="http:&#x2F;&#x2F;openweathermap.org&#x2F;img&#x2F;wn&#x2F;01n@2x.png" /><i>clear sky</i></b><br />Today, the sun rises at <b>오전 07:28</b> and sets at <b>오후 05:14</b>.</p>
 <h3>Where to find me</h3>
 <p><a href="https://github.com/eunchurn" target="_blank"><img alt="Github" src="https://img.shields.io/badge/GitHub-%2312100E.svg?&style=for-the-badge&logo=Github&logoColor=white" /></a> <a href="https://twitter.com/eunchurn" target="_blank"><img alt="Twitter" src="https://img.shields.io/badge/twitter-%231DA1F2.svg?&style=for-the-badge&logo=twitter&logoColor=white" /></a> <a href="https://soundcloud.com/eunchurn"><img alt="SoundCloud" src="https://img.shields.io/badge/-SoundCloud-FF3300?style=for-the-badge&logo=soundcloud&logoColor=white" /></a></p>
 
 ------------
-<p align="center">This <i>README</i> file is generated <b>every 3 hours</b>!</br>Last refresh: 12월 2일 수요일 오후 3:01 GMT+9<br />
+<p align="center">This <i>README</i> file is generated <b>every 3 hours</b>!</br>Last refresh: 12월 2일 수요일 오후 6:01 GMT+9<br />
 <p align="center"><img src="https://github.com/eunchurn/eunchurn/workflows/README%20build/badge.svg" /> <img alt="Stars" src="https://img.shields.io/github/stars/eunchurn/eunchurn?style=flat-square&labelColor=343b41"/> <img alt="Forks" src="https://img.shields.io/github/forks/eunchurn/eunchurn?style=flat-square&labelColor=343b41"/></p>
