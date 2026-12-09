@@ -14,9 +14,9 @@
  **🤓 My Personal GitHub Info** 
 
 ```properties
-🏆 12737 Personal contributions in the last year
+🏆 12741 Personal contributions in the last year
 
-🛡️ 47693 Total contributions when i start a github profile
+🛡️ 47697 Total contributions when i start a github profile
 
 💾 9.47 MB Used in Github's Storage
 
@@ -33,11 +33,11 @@ Not Opted to hire
 ```
 📆 **I am human 👨‍💻** 
 ```text
-🌞 Morning   439 commits    ████████░░░░░░░░░░░░░░░░   34.54%
+🌞 Morning   443 commits    ████████░░░░░░░░░░░░░░░░   34.85%
 
 🌆 Daytime   405 commits    ███████░░░░░░░░░░░░░░░░░   31.86%
 
-🌉 Evening   411 commits    ████████░░░░░░░░░░░░░░░░   32.34%
+🌉 Evening   407 commits    ████████░░░░░░░░░░░░░░░░   32.02%
 
 🌕 Night     16 commits     ▒░░░░░░░░░░░░░░░░░░░░░░░░   1.26%
 ```
@@ -46,9 +46,9 @@ Not Opted to hire
  ```text
 Monday       242 commits    ████░░░░░░░░░░░░░░░░░░░░   17.73%
 
-Tuesday      154 commits    ▒░░░░░░░░░░░░░░░░░░░░░░   11.28%
+Tuesday      156 commits    ▒░░░░░░░░░░░░░░░░░░░░░░   11.43%
 
-Wednesday    340 commits    ██████░░░░░░░░░░░░░░░░░░   24.91%
+Wednesday    342 commits    ██████░░░░░░░░░░░░░░░░░░   25.05%
 
 Thursday     213 commits    ▒░░░░░░░░░░░░░░░░░░░░░   15.6%
 
@@ -56,7 +56,7 @@ Friday       215 commits    ▒░░░░░░░░░░░░░░░░�
 
 Saturday     74 commits     ▒░░░░░░░░░░░░░░░░░░░░░░░   5.42%
 
-Sunday       127 commits    ▒░░░░░░░░░░░░░░░░░░░░░░   9.3%
+Sunday       123 commits    ▒░░░░░░░░░░░░░░░░░░░░░░   9.01%
 ```
 
 ***I Mostly Code in*** TypeScript 
@@ -91,7 +91,7 @@ TeX                      1 repo              ▒░░░░░░░░░░�
 
 
 ⌚ ***Last Stats Update on***
-Wed, 09 Dec 2026 03:01:20 GMT
+Wed, 09 Dec 2026 06:02:06 GMT
 <!--END_SECTION:waka-->
 
 <details>
@@ -264,10 +264,10 @@ Wed, 09 Dec 2026 03:01:20 GMT
 
 <h3>More..</h3>
 <p><img width="200" src="images/instagram-0.jpeg" /> <img width="200" src="images/instagram-1.jpeg" /> <img width="200" src="images/instagram-2.jpeg" /> <img width="200" src="images/instagram-3.jpeg" /></p>
-<p>posted by <a href="https://www.instagram.com/eunchurn/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Instagram_logo_2016.svg/1024px-Instagram_logo_2016.svg.png" width="20"/> @eunchurn!</a><br />Seoul, currently: <b> 7°C, <img width="20" src="http:&#x2F;&#x2F;openweathermap.org&#x2F;img&#x2F;wn&#x2F;10d@2x.png" /><i>moderate rain</i></b><br />Today, the sun rises at <b>오전 07:34</b> and sets at <b>오후 05:13</b>.</p>
+<p>posted by <a href="https://www.instagram.com/eunchurn/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Instagram_logo_2016.svg/1024px-Instagram_logo_2016.svg.png" width="20"/> @eunchurn!</a><br />Seoul, currently: <b> 8°C, <img width="20" src="http:&#x2F;&#x2F;openweathermap.org&#x2F;img&#x2F;wn&#x2F;04d@2x.png" /><i>overcast clouds</i></b><br />Today, the sun rises at <b>오전 07:34</b> and sets at <b>오후 05:13</b>.</p>
 <h3>Where to find me</h3>
 <p><a href="https://github.com/eunchurn" target="_blank"><img alt="Github" src="https://img.shields.io/badge/GitHub-%2312100E.svg?&style=for-the-badge&logo=Github&logoColor=white" /></a> <a href="https://twitter.com/eunchurn" target="_blank"><img alt="Twitter" src="https://img.shields.io/badge/twitter-%231DA1F2.svg?&style=for-the-badge&logo=twitter&logoColor=white" /></a> <a href="https://soundcloud.com/eunchurn"><img alt="SoundCloud" src="https://img.shields.io/badge/-SoundCloud-FF3300?style=for-the-badge&logo=soundcloud&logoColor=white" /></a></p>
 
 ------------
-<p align="center">This <i>README</i> file is generated <b>every 3 hours</b>!</br>Last refresh: 12월 9일 수요일 오후 12:01 GMT+9<br />
+<p align="center">This <i>README</i> file is generated <b>every 3 hours</b>!</br>Last refresh: 12월 9일 수요일 오후 3:01 GMT+9<br />
 <p align="center"><img src="https://github.com/eunchurn/eunchurn/workflows/README%20build/badge.svg" /> <img alt="Stars" src="https://img.shields.io/github/stars/eunchurn/eunchurn?style=flat-square&labelColor=343b41"/> <img alt="Forks" src="https://img.shields.io/github/forks/eunchurn/eunchurn?style=flat-square&labelColor=343b41"/></p>
