@@ -14,9 +14,9 @@
  **🤓 My Personal GitHub Info** 
 
 ```properties
-🏆 12974 Personal contributions in the last year
+🏆 12976 Personal contributions in the last year
 
-🛡️ 47930 Total contributions when i start a github profile
+🛡️ 47932 Total contributions when i start a github profile
 
 💾 9.49 MB Used in Github's Storage
 
@@ -33,30 +33,30 @@ Not Opted to hire
 ```
 📆 **I am human 👨‍💻** 
 ```text
-🌞 Morning   441 commits    ████████░░░░░░░░░░░░░░░░   34.53%
+🌞 Morning   441 commits    ████████░░░░░░░░░░░░░░░░   34.51%
 
-🌆 Daytime   418 commits    ████████░░░░░░░░░░░░░░░░   32.73%
+🌆 Daytime   419 commits    ████████░░░░░░░░░░░░░░░░   32.79%
 
-🌉 Evening   401 commits    ███████░░░░░░░░░░░░░░░░░   31.4%
+🌉 Evening   401 commits    ███████░░░░░░░░░░░░░░░░░   31.38%
 
 🌕 Night     17 commits     ▒░░░░░░░░░░░░░░░░░░░░░░░░   1.33%
 ```
 
 📅 **I do my best effort on** Wednesday
  ```text
-Monday       240 commits    ████░░░░░░░░░░░░░░░░░░░░   17.51%
+Monday       240 commits    ████░░░░░░░░░░░░░░░░░░░░   17.49%
 
-Tuesday      157 commits    ▒░░░░░░░░░░░░░░░░░░░░░░   11.45%
+Tuesday      157 commits    ▒░░░░░░░░░░░░░░░░░░░░░░   11.44%
 
-Wednesday    334 commits    ██████░░░░░░░░░░░░░░░░░░   24.36%
+Wednesday    334 commits    ██████░░░░░░░░░░░░░░░░░░   24.34%
 
-Thursday     213 commits    ▒░░░░░░░░░░░░░░░░░░░░░   15.54%
+Thursday     213 commits    ▒░░░░░░░░░░░░░░░░░░░░░   15.52%
 
-Friday       226 commits    ████░░░░░░░░░░░░░░░░░░░░   16.48%
+Friday       227 commits    ████░░░░░░░░░░░░░░░░░░░░   16.55%
 
-Saturday     80 commits     ▒░░░░░░░░░░░░░░░░░░░░░░░   5.84%
+Saturday     80 commits     ▒░░░░░░░░░░░░░░░░░░░░░░░   5.83%
 
-Sunday       121 commits    ▒░░░░░░░░░░░░░░░░░░░░░░   8.83%
+Sunday       121 commits    ▒░░░░░░░░░░░░░░░░░░░░░░   8.82%
 ```
 
 ***I Mostly Code in*** TypeScript 
@@ -91,7 +91,7 @@ TeX                      1 repo              ▒░░░░░░░░░░�
 
 
 ⌚ ***Last Stats Update on***
-Fri, 18 Dec 2026 12:01:20 GMT
+Fri, 18 Dec 2026 15:01:24 GMT
 <!--END_SECTION:waka-->
 
 <details>
@@ -269,5 +269,5 @@ Fri, 18 Dec 2026 12:01:20 GMT
 <p><a href="https://github.com/eunchurn" target="_blank"><img alt="Github" src="https://img.shields.io/badge/GitHub-%2312100E.svg?&style=for-the-badge&logo=Github&logoColor=white" /></a> <a href="https://twitter.com/eunchurn" target="_blank"><img alt="Twitter" src="https://img.shields.io/badge/twitter-%231DA1F2.svg?&style=for-the-badge&logo=twitter&logoColor=white" /></a> <a href="https://soundcloud.com/eunchurn"><img alt="SoundCloud" src="https://img.shields.io/badge/-SoundCloud-FF3300?style=for-the-badge&logo=soundcloud&logoColor=white" /></a></p>
 
 ------------
-<p align="center">This <i>README</i> file is generated <b>every 3 hours</b>!</br>Last refresh: 12월 18일 금요일 오후 9:01 GMT+9<br />
+<p align="center">This <i>README</i> file is generated <b>every 3 hours</b>!</br>Last refresh: 12월 19일 토요일 오전 12:01 GMT+9<br />
 <p align="center"><img src="https://github.com/eunchurn/eunchurn/workflows/README%20build/badge.svg" /> <img alt="Stars" src="https://img.shields.io/github/stars/eunchurn/eunchurn?style=flat-square&labelColor=343b41"/> <img alt="Forks" src="https://img.shields.io/github/forks/eunchurn/eunchurn?style=flat-square&labelColor=343b41"/></p>
