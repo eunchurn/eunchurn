@@ -14,17 +14,17 @@
  **🤓 My Personal GitHub Info** 
 
 ```properties
-🏆 12978 Personal contributions in the last year
+🏆 12995 Personal contributions in the last year
 
-🛡️ 47934 Total contributions when i start a github profile
+🛡️ 47951 Total contributions when i start a github profile
 
-💾 9.49 MB Used in Github's Storage
+💾 9.50 MB Used in Github's Storage
 
 Not Opted to hire
 
 📖 138 Public repos 
 
-🔐 256 Private repos 
+🔐 257 Private repos 
 
 🔃 38 Followers 
 
@@ -44,24 +44,24 @@ Not Opted to hire
 
 📅 **I do my best effort on** Wednesday
  ```text
-Monday       240 commits    ████░░░░░░░░░░░░░░░░░░░░   17.49%
+Monday       240 commits    ████░░░░░░░░░░░░░░░░░░░░   17.3%
 
-Tuesday      157 commits    ▒░░░░░░░░░░░░░░░░░░░░░░   11.44%
+Tuesday      157 commits    ▒░░░░░░░░░░░░░░░░░░░░░░   11.32%
 
-Wednesday    334 commits    ██████░░░░░░░░░░░░░░░░░░   24.34%
+Wednesday    334 commits    ██████░░░░░░░░░░░░░░░░░░   24.08%
 
-Thursday     213 commits    ▒░░░░░░░░░░░░░░░░░░░░░   15.52%
+Thursday     213 commits    ▒░░░░░░░░░░░░░░░░░░░░░   15.36%
 
-Friday       227 commits    ████░░░░░░░░░░░░░░░░░░░░   16.55%
+Friday       242 commits    ████░░░░░░░░░░░░░░░░░░░░   17.45%
 
-Saturday     80 commits     ▒░░░░░░░░░░░░░░░░░░░░░░░   5.83%
+Saturday     80 commits     ▒░░░░░░░░░░░░░░░░░░░░░░░   5.77%
 
-Sunday       121 commits    ▒░░░░░░░░░░░░░░░░░░░░░░   8.82%
+Sunday       121 commits    ▒░░░░░░░░░░░░░░░░░░░░░░   8.72%
 ```
 
 ***I Mostly Code in*** TypeScript 
 ```text
-TypeScript               63 repos            ████████████████░░░░░░░░   67.74%
+TypeScript               64 repos            █████████████████░░░░░░░   68.82%
 
 Shell                    8 repos             ▒░░░░░░░░░░░░░░░░░░░░░░   8.6%
 
@@ -70,8 +70,6 @@ Vue                      5 repos             ▒░░░░░░░░░░�
 HTML                     3 repos             ▒░░░░░░░░░░░░░░░░░░░░░░░░   3.23%
 
 JavaScript               3 repos             ▒░░░░░░░░░░░░░░░░░░░░░░░░   3.23%
-
-CSS                      2 repos             ▒░░░░░░░░░░░░░░░░░░░░░░░░   2.15%
 
 Go                       2 repos             ▒░░░░░░░░░░░░░░░░░░░░░░░░   2.15%
 
@@ -86,12 +84,14 @@ Java                     1 repo              ▒░░░░░░░░░░�
 Python                   1 repo              ▒░░░░░░░░░░░░░░░░░░░░░░░░   1.08%
 
 TeX                      1 repo              ▒░░░░░░░░░░░░░░░░░░░░░░░░   1.08%
+
+CSS                      1 repo              ▒░░░░░░░░░░░░░░░░░░░░░░░░   1.08%
 ```
 
 
 
 ⌚ ***Last Stats Update on***
-Fri, 18 Dec 2026 21:01:05 GMT
+Sat, 19 Dec 2026 00:02:32 GMT
 <!--END_SECTION:waka-->
 
 <details>
@@ -264,10 +264,10 @@ Fri, 18 Dec 2026 21:01:05 GMT
 
 <h3>More..</h3>
 <p><img width="200" src="images/instagram-0.jpeg" /> <img width="200" src="images/instagram-1.jpeg" /> <img width="200" src="images/instagram-2.jpeg" /> <img width="200" src="images/instagram-3.jpeg" /></p>
-<p>posted by <a href="https://www.instagram.com/eunchurn/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Instagram_logo_2016.svg/1024px-Instagram_logo_2016.svg.png" width="20"/> @eunchurn!</a><br />Seoul, currently: <b> -3°C, <img width="20" src="http:&#x2F;&#x2F;openweathermap.org&#x2F;img&#x2F;wn&#x2F;01n@2x.png" /><i>clear sky</i></b><br />Today, the sun rises at <b>오전 07:41</b> and sets at <b>오후 05:15</b>.</p>
+<p>posted by <a href="https://www.instagram.com/eunchurn/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Instagram_logo_2016.svg/1024px-Instagram_logo_2016.svg.png" width="20"/> @eunchurn!</a><br />Seoul, currently: <b> -4°C, <img width="20" src="http:&#x2F;&#x2F;openweathermap.org&#x2F;img&#x2F;wn&#x2F;01d@2x.png" /><i>clear sky</i></b><br />Today, the sun rises at <b>오전 07:41</b> and sets at <b>오후 05:15</b>.</p>
 <h3>Where to find me</h3>
 <p><a href="https://github.com/eunchurn" target="_blank"><img alt="Github" src="https://img.shields.io/badge/GitHub-%2312100E.svg?&style=for-the-badge&logo=Github&logoColor=white" /></a> <a href="https://twitter.com/eunchurn" target="_blank"><img alt="Twitter" src="https://img.shields.io/badge/twitter-%231DA1F2.svg?&style=for-the-badge&logo=twitter&logoColor=white" /></a> <a href="https://soundcloud.com/eunchurn"><img alt="SoundCloud" src="https://img.shields.io/badge/-SoundCloud-FF3300?style=for-the-badge&logo=soundcloud&logoColor=white" /></a></p>
 
 ------------
-<p align="center">This <i>README</i> file is generated <b>every 3 hours</b>!</br>Last refresh: 12월 19일 토요일 오전 6:00 GMT+9<br />
+<p align="center">This <i>README</i> file is generated <b>every 3 hours</b>!</br>Last refresh: 12월 19일 토요일 오전 9:02 GMT+9<br />
 <p align="center"><img src="https://github.com/eunchurn/eunchurn/workflows/README%20build/badge.svg" /> <img alt="Stars" src="https://img.shields.io/github/stars/eunchurn/eunchurn?style=flat-square&labelColor=343b41"/> <img alt="Forks" src="https://img.shields.io/github/forks/eunchurn/eunchurn?style=flat-square&labelColor=343b41"/></p>
