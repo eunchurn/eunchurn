@@ -14,11 +14,11 @@
  **🤓 My Personal GitHub Info** 
 
 ```properties
-🏆 13278 Personal contributions in the last year
+🏆 13301 Personal contributions in the last year
 
-🛡️ 48234 Total contributions when i start a github profile
+🛡️ 48257 Total contributions when i start a github profile
 
-💾 10.72 MB Used in Github's Storage
+💾 10.79 MB Used in Github's Storage
 
 Not Opted to hire
 
@@ -33,30 +33,30 @@ Not Opted to hire
 ```
 📆 **I am human 👨‍💻** 
 ```text
-🌞 Morning   481 commits    ████████░░░░░░░░░░░░░░░░   32.9%
+🌞 Morning   481 commits    ████████░░░░░░░░░░░░░░░░   32.59%
 
-🌆 Daytime   503 commits    ████████░░░░░░░░░░░░░░░░   34.4%
+🌆 Daytime   517 commits    ████████░░░░░░░░░░░░░░░░   35.03%
 
-🌉 Evening   461 commits    ███████░░░░░░░░░░░░░░░░░   31.53%
+🌉 Evening   461 commits    ███████░░░░░░░░░░░░░░░░░   31.23%
 
-🌕 Night     17 commits     ▒░░░░░░░░░░░░░░░░░░░░░░░░   1.16%
+🌕 Night     17 commits     ▒░░░░░░░░░░░░░░░░░░░░░░░░   1.15%
 ```
 
 📅 **I do my best effort on** Wednesday
  ```text
-Monday       270 commits    ████░░░░░░░░░░░░░░░░░░░░   17.14%
+Monday       270 commits    ████░░░░░░░░░░░░░░░░░░░░   16.99%
 
-Tuesday      221 commits    ▒░░░░░░░░░░░░░░░░░░░░░   14.03%
+Tuesday      221 commits    ▒░░░░░░░░░░░░░░░░░░░░░   13.91%
 
-Wednesday    326 commits    █████░░░░░░░░░░░░░░░░░░░   20.7%
+Wednesday    346 commits    █████░░░░░░░░░░░░░░░░░░░   21.77%
 
-Thursday     213 commits    ▒░░░░░░░░░░░░░░░░░░░░░   13.52%
+Thursday     213 commits    ▒░░░░░░░░░░░░░░░░░░░░░   13.4%
 
-Friday       248 commits    ▒░░░░░░░░░░░░░░░░░░░░░   15.75%
+Friday       242 commits    ▒░░░░░░░░░░░░░░░░░░░░░   15.23%
 
-Saturday     140 commits    ▒░░░░░░░░░░░░░░░░░░░░░░   8.89%
+Saturday     140 commits    ▒░░░░░░░░░░░░░░░░░░░░░░   8.81%
 
-Sunday       157 commits    ▒░░░░░░░░░░░░░░░░░░░░░░   9.97%
+Sunday       157 commits    ▒░░░░░░░░░░░░░░░░░░░░░░   9.88%
 ```
 
 ***I Mostly Code in*** TypeScript 
@@ -91,7 +91,7 @@ CSS                      1 repo              ▒░░░░░░░░░░�
 
 
 ⌚ ***Last Stats Update on***
-Wed, 23 Dec 2026 09:01:09 GMT
+Wed, 23 Dec 2026 12:01:08 GMT
 <!--END_SECTION:waka-->
 
 <details>
@@ -264,10 +264,10 @@ Wed, 23 Dec 2026 09:01:09 GMT
 
 <h3>More..</h3>
 <p><img width="200" src="images/instagram-0.jpeg" /> <img width="200" src="images/instagram-1.jpeg" /> <img width="200" src="images/instagram-2.jpeg" /> <img width="200" src="images/instagram-3.jpeg" /></p>
-<p>posted by <a href="https://www.instagram.com/eunchurn/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Instagram_logo_2016.svg/1024px-Instagram_logo_2016.svg.png" width="20"/> @eunchurn!</a><br />Seoul, currently: <b> 8°C, <img width="20" src="http:&#x2F;&#x2F;openweathermap.org&#x2F;img&#x2F;wn&#x2F;04n@2x.png" /><i>broken clouds</i></b><br />Today, the sun rises at <b>오전 07:43</b> and sets at <b>오후 05:17</b>.</p>
+<p>posted by <a href="https://www.instagram.com/eunchurn/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Instagram_logo_2016.svg/1024px-Instagram_logo_2016.svg.png" width="20"/> @eunchurn!</a><br />Seoul, currently: <b> 7°C, <img width="20" src="http:&#x2F;&#x2F;openweathermap.org&#x2F;img&#x2F;wn&#x2F;04n@2x.png" /><i>broken clouds</i></b><br />Today, the sun rises at <b>오전 07:43</b> and sets at <b>오후 05:17</b>.</p>
 <h3>Where to find me</h3>
 <p><a href="https://github.com/eunchurn" target="_blank"><img alt="Github" src="https://img.shields.io/badge/GitHub-%2312100E.svg?&style=for-the-badge&logo=Github&logoColor=white" /></a> <a href="https://twitter.com/eunchurn" target="_blank"><img alt="Twitter" src="https://img.shields.io/badge/twitter-%231DA1F2.svg?&style=for-the-badge&logo=twitter&logoColor=white" /></a> <a href="https://soundcloud.com/eunchurn"><img alt="SoundCloud" src="https://img.shields.io/badge/-SoundCloud-FF3300?style=for-the-badge&logo=soundcloud&logoColor=white" /></a></p>
 
 ------------
-<p align="center">This <i>README</i> file is generated <b>every 3 hours</b>!</br>Last refresh: 12월 23일 수요일 오후 6:00 GMT+9<br />
+<p align="center">This <i>README</i> file is generated <b>every 3 hours</b>!</br>Last refresh: 12월 23일 수요일 오후 9:00 GMT+9<br />
 <p align="center"><img src="https://github.com/eunchurn/eunchurn/workflows/README%20build/badge.svg" /> <img alt="Stars" src="https://img.shields.io/github/stars/eunchurn/eunchurn?style=flat-square&labelColor=343b41"/> <img alt="Forks" src="https://img.shields.io/github/forks/eunchurn/eunchurn?style=flat-square&labelColor=343b41"/></p>
