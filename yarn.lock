@@ -561,10 +561,10 @@ combined-stream@^1.0.6, combined-stream@^1.0.8, combined-stream@~1.0.6:
   dependencies:
     delayed-stream "~1.0.0"
 
-commit-and-tag-version@13.6.1:
-  version "13.6.1"
-  resolved "https://registry.yarnpkg.com/commit-and-tag-version/-/commit-and-tag-version-13.6.1.tgz#5e58f9dec0988916ccac610d4f0ef5eada441c3b"
-  integrity sha512-se4gp6oygwrfWCjHUCbpeoUfcWchKh8/54h5ooXs/3V4MTgXeFnEOIuvilcUMp/bv3kVIkr3mclgt2/9AKVZHg==
+commit-and-tag-version@13.6.2:
+  version "13.6.2"
+  resolved "https://registry.yarnpkg.com/commit-and-tag-version/-/commit-and-tag-version-13.6.2.tgz#03588a5bd1d8cbd7647ec2ad6330696c11e1f72b"
+  integrity sha512-reOlFh4BIeCtbrnJe1+3u5/6+jm03M91e7X/YVnRKWV/2g91JobPCIFttClElQo0dgkcH0BSe3HPHl19v9xOiQ==
   dependencies:
     "@conventional-changelog/git-client" "3.2.0"
     "@conventional-changelog/template" "1.4.1"
